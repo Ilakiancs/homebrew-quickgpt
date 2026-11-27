@@ -1,6 +1,6 @@
 cask "quickgpt" do
-  version "1.0.0"
-  sha256 "643281b4bdde837a7b7a2f331954d01833207be3c6c822de374d6bf8e4d87f8d"
+  version "1.1.0"
+  sha256 "b8ec336807b1275f6b4876f393bb2c778066474665a7577dda07902758fb4f10"
 
   url "https://github.com/Ilakiancs/QuickGPT/releases/download/v#{version}/QuickGPT.zip"
   name "QuickGPT"
